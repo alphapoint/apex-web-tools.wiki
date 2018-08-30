@@ -208,33 +208,7 @@ _integer_. Number of lines to show before pagination.
 
 # TVChart
 
-These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the (TradingView Charting Library Wiki)[https://github.com/tradingview/charting_library/wiki].
-
-## timezone
-
-_string_. Timezone used when displaying date/time information on the various axes. 
-
-Default:
-```javascript
-{
-  TVChart: {
-    timezone: "America/New_York"
-  }
-}
-```
-
-## locale
-
-_string_. Language code used for localizations.
-
-Default:
-```javascript
-{
-  TVChart: {
-    locale: "en"
-  }
-}
-```
+These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the (TradingView Charting Library Wiki)[https://github.com/tradingview/charting_library/wiki] (requires (special access)[https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/]).
 
 ## disabled_features
 
@@ -259,4 +233,42 @@ Default:
       "save_chart_properties_to_local_storage"
     ]
   }
+```
+
+## library_path
+_string_. Path to your copy of the TradingView charting library, relative to the web root.
+
+Default:
+```javascript
+{
+  TVChart: {
+    library_path: '/vendor/tradingView/'
+  }
+}
+```
+
+## locale
+
+_string_. Language code used for localizations.
+
+Default:
+```javascript
+{
+  TVChart: {
+    locale: "en"
+  }
+}
+```
+
+## timezone
+
+_string_. Timezone used when displaying date/time information on the various axes. 
+
+Default:
+```javascript
+{
+  TVChart: {
+    timezone: "America/New_York"
+  }
+}
 ```
