@@ -30,7 +30,7 @@ _string_. Formats supported are any ordering of `M`/`MM`, `D`/`DD` and `YYYY` wi
 Default
 ```javascript
 {
-  default: {
+  global: {
     dateFormat: "M/D/YYYY"
   }
 }
@@ -42,7 +42,7 @@ _string_. Time display format based on the [date-fns format tokens](https://date
 Default
 ```javascript
 {
-  default: {
+  global: {
     timeFormat: "HH:mm:ss"
   }
 }
@@ -54,7 +54,7 @@ _string_. A combination of the above, e.g. `MM/DD/YYYY HH:mm`.
 Default
 ```javascript
 {
-  default: {
+  global: {
     dateTimeFormat: "M-D-YYYY h:mma"
   }
 }
