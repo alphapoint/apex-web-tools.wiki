@@ -1,1 +1,0 @@
-Welcome to the **APEX Web** operator manual.
