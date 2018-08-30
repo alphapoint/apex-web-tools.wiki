@@ -238,7 +238,7 @@ These are settings passed along to TradingView. The properties listed here are c
 _string_. Path to a css file that can be injected into the TradingView wrapper.
 
 ## disabled_features
-_array_. List of default features that will be turned off when the chart loads.
+_array_. List of [featuresets](http://tradingview.github.io/featuresets.html) that will be turned off when the chart loads.
 
 ## library_path
 _string_. Path to your copy of the TradingView charting library, relative to the web root.
