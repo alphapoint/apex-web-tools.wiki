@@ -12,26 +12,8 @@ _string_. Valid values are as follows:
 - `"MILAN"` - Retail-oriented cryptocurrency buy, sell, and wallet interface. Includes the `NEWYORK` trading interface.
 - `"CAPETOWN"` - Up-front KYC workflow that otherwise includes all the features of `MILAN`.
 
-Default:
-```javascript
-{
-  global: {
-    template: 'NEWYORK'
-  }
-}
-```
-
 ## siteName
 _string_. Used in the page footer and in the Google Authenticator app.
-
-Default:
-```javascript
-{
-  global: {
-    siteName: 'My Cool Exchange'
-  }
-}
-```
 
 ## gateway
 
@@ -41,7 +23,7 @@ _string_. URL of the APEX gateway, provided by AlphaPoint. May be dynamically ch
 _string_. Valid values are BCP 47 language tags e.g. `"en-US"`, `"pt-BR"`
 
 ## dateFormat
-_string_. Formats supported are any ordering of M/MM, D/DD and YYYY with -, /, or . separators.
+_string_. Formats supported are any ordering of `M`/`MM`, `D`/`DD` and `YYYY` with `-`, `/`, or `.` separators.
 
 ## timeFormat
 _string_. Time display format based on the [date-fns format tokens](https://date-fns.org/v1.29.0/docs/format) e.g. `HH:mm:ss`.
@@ -108,14 +90,111 @@ A form field looks like this:
 # RecentActivity
 
 ## showTransfers
-_boolean_
+_boolean_. Determines whether in-exchange transfers ("Send to a Friend") should be shown in the Recent Activity feed.
+
+Default:
+```javascript
+{
+  RecentActivity: {
+    showTransfers: false
+  }
+}
+```
 
 # SignupForm
-## useEmailAsUsername
-_boolean_. Allows the User to use the email as it's username, this configuration option is also used in the *"Problem Logging In"* modal
-since this will tell if the app should expect an email as the input or not
 
-# OrderHistory
- * usePagination: *boolean*
- 
- * maxLines: *integer*
+## useEmailAsUsername
+_boolean_. Allows the User to use the email as it's username, this configuration option is also used in the *"Problem Logging In"* modal since this will tell if the app should expect an email as the input or not
+
+Default:
+```javascript
+{
+  SignupForm: {
+    useEmailAsUsername: false
+  }
+}
+```
+
+## AdditionalFields
+_array_. Collect additional information on the signup form which will be saved along with the rest of the user's profile once signup is complete.
+
+```javascript
+    [{
+        "label": "First Name",
+        "name": "firstName",
+        "type": "text",
+        "validators": ["required"]
+    }]
+```
+
+# TradingLayout
+
+## usePagination
+_boolean_. Determines whether pagination is used on the trading page.
+
+Default:
+```javascript
+{
+  TradingLayout: {
+    usePagination: true
+  }
+}
+```
+
+## maxLines
+_integer_. Number of lines to show before pagination.
+
+# TVChart
+
+These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the (TradingView Charting Library Wiki)[https://github.com/tradingview/charting_library/wiki].
+
+## timezone
+
+_string_. Timezone used when displaying date/time information on the various axes. 
+
+Default:
+```javascript
+{
+  TVChart: {
+    timezone: "America/New_York"
+  }
+}
+```
+
+## locale
+
+_string_. Language code used for localizations.
+
+Default:
+```javascript
+{
+  TVChart: {
+    locale: "en"
+  }
+}
+```
+
+## disabled_features
+
+_array_. List of default features that will be turned off when the chart loads.
+
+Default:
+```javascript
+ "TVChart": {
+    "timezone": "America/New_York",
+    "locale": "en",
+    "disabled_features": [
+      "header_widget",
+      "timeframes_toolbar",
+      "control_bar",
+      "edit_buttons_in_legend",
+      "context_menus",
+      "left_toolbar",
+      "header_symbol_search",
+      "header_compare",
+      "header_fullscreen_button",
+      "use_localstorage_for_settings",
+      "save_chart_properties_to_local_storage"
+    ]
+  }
+```
