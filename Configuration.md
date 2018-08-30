@@ -9,15 +9,17 @@ Each main heading is a property in the configuration file, while each sub headin
 _string_. Valid values are as follows: 
 
 - `"NEWYORK"` - Advanced trading interface with a robust settings and KYC interface
-- `"MILAN"` - Retail-oriented cryptocurrency buy, sell, and wallet interface. Includes the `NEWYORK` trading interface.
+- `"MILAN"` - Retail-oriented cryptocurrency buy, sell, and wallet interface. Also includes the `NEWYORK` trading interface.
 - `"CAPETOWN"` - Up-front KYC workflow that otherwise includes all the features of `MILAN`.
 
 ## siteName
 _string_. Used in the page footer and in the Google Authenticator app.
 
 ## gateway
-
 _string_. URL of the APEX gateway, provided by AlphaPoint. May be dynamically changed during deployment process.
+
+## theme
+_string_. Changes the base color scheme of the interface. Choices are `dark` and `light`.
 
 ## locale
 _string_. Valid values are BCP 47 language tags e.g. `"en-US"`, `"pt-BR"`
@@ -25,11 +27,38 @@ _string_. Valid values are BCP 47 language tags e.g. `"en-US"`, `"pt-BR"`
 ## dateFormat
 _string_. Formats supported are any ordering of `M`/`MM`, `D`/`DD` and `YYYY` with `-`, `/`, or `.` separators.
 
+Default
+```javascript
+{
+  default: {
+    dateFormat: "M/D/YYYY"
+  }
+}
+```
+
 ## timeFormat
-_string_. Time display format based on the [date-fns format tokens](https://date-fns.org/v1.29.0/docs/format) e.g. `HH:mm:ss`.
+_string_. Time display format based on the [date-fns format tokens](https://date-fns.org/v1.29.0/docs/format).
+
+Default
+```javascript
+{
+  default: {
+    timeFormat: "HH:mm:ss"
+  }
+}
+```
 
 ## dateTimeFormat
 _string_. A combination of the above, e.g. `MM/DD/YYYY HH:mm`.
+
+Default
+```javascript
+{
+  default: {
+    dateTimeFormat: "M-D-YYYY h:mma"
+  }
+}
+```
 
 ## Products
 _array of strings_. Contains an array of products that are going to be used in the app, e.g. `["BTC", "ETH", "LTC", "USD"]`. If set, products not included on this list will effectively be ignored. Otherwise, all products will be shown in the order they were entered.
@@ -62,17 +91,17 @@ _boolean_. Maximum results shown in balances activity.
 # KYC
 Has two properties, type and levels
 
-## type: *string*
-KYC type
+## type
+_string_. KYC type. Valid options are `IM` (Identity Mind) and `Manual`.
 
-## levels: *array* 
-The different levels available for the current kyc type each level will have information such us:
+## levels 
+_array of objects_. The different levels available for the current kyc type each level will have information such us:
 
-* label: Text to be displayed that will work as the level name
-* description
-* verifiedMessage: the text to display when that level has been verified
-* underReviewMessage: text to display when this level is under review
-* sections: The sections array holds this level form for applying for the next level
+* `label` - Text to be displayed that will work as the level name
+* `description`
+* `verifiedMessage`: the text to display when that level has been verified
+* `underReviewMessage`: text to display when this level is under review
+* `sections`: The sections array holds this level form for applying for the next level
 
 ### levels.sections
 
@@ -85,6 +114,20 @@ A form field looks like this:
         "type": "text",
         "validators": ["required"]
     }
+```
+
+# Pagination
+
+## maxPages
+_integer_. Number of page numbers listed at the center of the common pagination component.
+
+Default:
+```javascript
+{
+  "Pagination": {
+    "maxPages": 5
+  }
+}
 ```
 
 # RecentActivity
@@ -100,6 +143,25 @@ Default:
   }
 }
 ```
+
+# RetailBuySell
+
+## dealPrices
+_object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
+
+Default:
+```javascript
+{
+  "RetailBuySell": {
+    "dealPrices": {
+      "BTCUSD": [100, 200, 500, 1000],
+      "ETHUSD": [100, 200, 500, 1000],
+      "LTCUSD": [100, 200, 500, 1000],
+      "BCHUSD": [100, 200, 500, 1000],
+      "LTCBTC": [0.1, 0.5, 1, 2]
+    }
+  }
+}
 
 # SignupForm
 
