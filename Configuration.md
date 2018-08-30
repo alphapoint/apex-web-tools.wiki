@@ -42,38 +42,11 @@ _string_. Valid values are BCP 47 language tags e.g. `"en-US"`, `"pt-BR"`
 ## dateFormat
 _string_. Formats supported are any ordering of `M`/`MM`, `D`/`DD` and `YYYY` with `-`, `/`, or `.` separators.
 
-Default
-```javascript
-{
-  global: {
-    dateFormat: "M/D/YYYY"
-  }
-}
-```
-
 ## timeFormat
 _string_. Time display format based on the [date-fns format tokens](https://date-fns.org/v1.29.0/docs/format).
 
-Default
-```javascript
-{
-  global: {
-    timeFormat: "HH:mm:ss"
-  }
-}
-```
-
 ## dateTimeFormat
 _string_. A combination of the above, e.g. `MM/DD/YYYY HH:mm`.
-
-Default
-```javascript
-{
-  global: {
-    dateTimeFormat: "M-D-YYYY h:mma"
-  }
-}
-```
 
 ## Products
 _array of strings_. Contains an array of products that are going to be used in the app, e.g. `["BTC", "ETH", "LTC", "USD"]`. If set, products not included on this list will effectively be ignored. Otherwise, all products will be shown in the order they were entered.
@@ -81,8 +54,33 @@ _array of strings_. Contains an array of products that are going to be used in t
 ## Instruments
 _array of strings_. Same as products but for instruments, e.g. `["BTCUSD", "ETHUSD", "LTCBTC"]`. Again, if this option is set, any instruments not included on this list will be ignored. Otherwise, all instruments will be shown in the order they were entered.
 
-# Deposit
+# BalancesLayout
+```javascript
+{
+  "BalancesLayout": {
+    "usePagination": true,
+    "maxLines": 100
+  }
+}
+```
 
+## usePagination
+_boolean_. Used to control whether or not to show pagination controls.
+
+## maxLines
+_boolean_. Maximum results shown in balances activity.
+
+# Deposit
+```javascript
+{
+  "Deposit": {
+    "generateNewKey": true,
+    "BankName": "My Bank",
+    "BankWireNumber": "1234567890",
+    "BankAccountNumber": "123456"
+  }
+}
+```
 ## generateNewKey
 _boolean_. If set to `true`, a new deposit address will be provided to the user each time they open the deposit interface (recommended). Otherwise, only one deposit address will be provided to the user.
 
@@ -94,14 +92,6 @@ _string_. Displayed during fiat deposits.
 
 ## BanAccountNumber
 _string_. Displayed during fiat deposits. 
-
-# BalancesLayout
-
-## usePagination
-_boolean_. Used to control whether or not to show pagination controls.
-
-## maxLines
-_boolean_. Maximum results shown in balances activity.
 
 # KYC
 Has two properties, type and levels
