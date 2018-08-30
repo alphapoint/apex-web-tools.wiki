@@ -29,6 +29,34 @@ Time display format based on the [date-fns format tokens](https://date-fns.org/v
 ## dateTimeFormat
 A combination of the above, e.g. `MM/DD/YYYY HH:mm`.
 
+# Products
+Contains an array of products that are going to be used in the app, e.g. `["BTC", "ETH", "LTC", "USD"]`. If set, products not included on this list will effectively be ignored. Otherwise, all products will be shown in the order they were entered.
+
+# Instruments
+Same as products but for instruments, e.g. `["BTCUSD", "ETHUSD", "LTCBTC"]`. Again, if this option is set, any instruments not included on this list will be ignored. Otherwise, all instruments will be shown in the order they were entered.
+
+# Deposit
+
+## generateNewKey
+_boolean_. If set to `true`, a new deposit address will be provided to the user each time they open the deposit interface (recommended). Otherwise, only one deposit address will be provided to the user.
+
+## BankName
+_string_. Displayed during fiat deposits. 
+
+## BankWireNumber
+_string_. Displayed during fiat deposits. 
+
+## BanAccountNumber
+_string_. Displayed during fiat deposits. 
+
+# BalancesLayout
+
+## usePagination
+_boolean_. Used to control whether or not to show pagination controls.
+
+## maxLines
+_boolean_. Maximum results shown in balances activity.
+
 # KYC
 Has two properties, type and levels
 
@@ -56,11 +84,6 @@ A form field looks like this:
         "validators": ["required"]
     }
 ```
-# Products
-Contains an array of products that are going to be used in the app
-
-# Instruments
-Same as products but for instruments
 
 # SignupForm
 ## useEmailAsUsername: *boolean*
