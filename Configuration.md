@@ -4,6 +4,21 @@ Each main heading is a property in the configuration file, while each sub headin
 
 # global
 
+```javascript
+{
+  "global": {
+    "template": "MILAN",
+    "siteName": "AlphaPoint",
+    "gateway": "wss://api_apexqa.alphapoint.com/WSGateway/",
+    "theme": "dark",
+    "locale": "en-US",
+    "dateFormat": "M/D/YYYY",
+    "timeFormat": "HH:mm:ss",
+    "dateTimeFormat": "M-D-YYYY h:mma"
+  }
+}
+```
+
 ## template
 
 _string_. Valid values are as follows: 
