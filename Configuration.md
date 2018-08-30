@@ -8,9 +8,9 @@ Each main heading is a property in the configuration file, while each sub headin
 
 _string_. Valid values are as follows: 
 
-- `"NEWYORK"` - Advanced trading interface with a robust settings and KYC interface
-- `"MILAN"` - Retail-oriented cryptocurrency buy, sell, and wallet interface. Also includes the `NEWYORK` trading interface.
-- `"CAPETOWN"` - Up-front KYC workflow that otherwise includes all the features of `MILAN`.
+- `NEWYORK`: Advanced trading interface with a robust settings and KYC interface
+- `MILAN`: Retail-oriented cryptocurrency buy, sell, and wallet interface. Also includes the `NEWYORK` trading interface.
+- `CAPETOWN`: Up-front KYC workflow that otherwise includes all the features of `MILAN`.
 
 ## siteName
 _string_. Used in the page footer and in the Google Authenticator app.
