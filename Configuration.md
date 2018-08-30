@@ -9,7 +9,7 @@ Each main heading is a property in the configuration file, while each sub headin
   "global": {
     "template": "MILAN",
     "siteName": "AlphaPoint",
-    "gateway": "wss://api_apexqa.alphapoint.com/WSGateway/",
+    "gateway": "wss://api_demo.alphapoint.com/WSGateway/",
     "theme": "dark",
     "locale": "en-US",
     "dateFormat": "M/D/YYYY",
