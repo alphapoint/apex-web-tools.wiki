@@ -12,7 +12,7 @@ _string_. Valid values are as follows:
 - `"MILAN"` - Retail-oriented cryptocurrency buy, sell, and wallet interface. Includes the `NEWYORK` trading interface.
 - `"CAPETOWN"` - Up-front KYC workflow that otherwise includes all the features of `MILAN`.
 
-### Default:
+Default:
 ```javascript
 {
   global: {
@@ -23,6 +23,15 @@ _string_. Valid values are as follows:
 
 ## siteName
 _string_. Used in the page footer and in the Google Authenticator app.
+
+Default:
+```javascript
+{
+  global: {
+    siteName: 'My Cool Exchange'
+  }
+}
+```
 
 ## gateway
 
