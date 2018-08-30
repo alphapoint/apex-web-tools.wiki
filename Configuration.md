@@ -48,10 +48,10 @@ _string_. Time display format based on the [date-fns format tokens](https://date
 ## dateTimeFormat
 _string_. A combination of the above, e.g. `MM/DD/YYYY HH:mm`.
 
-## Products
+## products
 _array of strings_. Contains an array of products that are going to be used in the app, e.g. `["BTC", "ETH", "LTC", "USD"]`. If set, products not included on this list will effectively be ignored. Otherwise, all products will be shown in the order they were entered.
 
-## Instruments
+## instruments
 _array of strings_. Same as products but for instruments, e.g. `["BTCUSD", "ETHUSD", "LTCBTC"]`. Again, if this option is set, any instruments not included on this list will be ignored. Otherwise, all instruments will be shown in the order they were entered.
 
 # BalancesLayout
@@ -94,7 +94,7 @@ _string_. Displayed during fiat deposits.
 _string_. Displayed during fiat deposits. 
 
 # KYC
-Has two properties, type and levels
+The know your customer (KYC) workflows within the APEX platform are varied depending on the platform, and should not be adjusted without consulting with an expert at AlphaPoint.
 
 ## type
 _string_. KYC type. Valid options are `IM` (Identity Mind) and `Manual`.
@@ -122,25 +122,17 @@ A form field looks like this:
 ```
 
 # Pagination
-
-## maxPages
-_integer_. Number of page numbers listed at the center of the common pagination component.
-
-Default:
 ```javascript
 {
   "Pagination": {
     "maxPages": 5
-  }
+  },
 }
 ```
+## maxPages
+_integer_. Number of page numbers listed at the center of the common pagination component.
 
 # RecentActivity
-
-## showTransfers
-_boolean_. Determines whether in-exchange transfers ("Send to a Friend") should be shown in the Recent Activity feed.
-
-Default:
 ```javascript
 {
   RecentActivity: {
@@ -148,13 +140,11 @@ Default:
   }
 }
 ```
+## showTransfers
+_boolean_. Determines whether in-exchange transfers ("Send to a Friend") should be shown in the Recent Activity feed.
+
 
 # RetailBuySell
-
-## dealPrices
-_object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
-
-Default:
 ```javascript
 {
   "RetailBuySell": {
@@ -167,13 +157,13 @@ Default:
     }
   }
 }
+```
+
+## dealPrices
+_object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
 
 # SignupForm
 
-## useEmailAsUsername
-_boolean_. Allows the User to use the email as it's username, this configuration option is also used in the *"Problem Logging In"* modal since this will tell if the app should expect an email as the input or not
-
-Default:
 ```javascript
 {
   SignupForm: {
@@ -182,8 +172,11 @@ Default:
 }
 ```
 
-## AdditionalFields
-_array_. Collect additional information on the signup form which will be saved along with the rest of the user's profile once signup is complete.
+## useEmailAsUsername
+_boolean_. Signup forms will no longer include a user name field, and use the email instead. This configuration option is also used in the *"Problem Logging In"* modal, where an already-entered username can be used as an email.
+
+## additionalFields
+_array of objects_. Collect additional information on the signup form which will be saved along with the rest of the user's profile once signup is complete. A field could look like this:
 
 ```javascript
     [{
@@ -195,33 +188,33 @@ _array_. Collect additional information on the signup form which will be saved a
 ```
 
 # TradingLayout
+```javascript
+{
+  TradingLayout: {
+    chart: 'TradingView',
+    usePagination: true,
+    maxLines: 6
+  }
+}
+```
+## chart
+_string_. Choose which charting library to use.
+
+- `APEX`: a high-performance but streamlined chart library that uses no external dependencies
+- `TradingView`: the industry standard in price charting, with a huge number of features and options
 
 ## usePagination
 _boolean_. Determines whether pagination is used on the trading page.
 
-Default:
-```javascript
-{
-  TradingLayout: {
-    usePagination: true
-  }
-}
-```
-
 ## maxLines
 _integer_. Number of lines to show before pagination.
 
-# TVChart
+# TradingView
 
 These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the (TradingView Charting Library Wiki)[https://github.com/tradingview/charting_library/wiki] (requires (special access)[https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/]).
-
-## disabled_features
-
-_array_. List of default features that will be turned off when the chart loads.
-
-Default:
 ```javascript
- "TVChart": {
+{
+  "TVChart": {
     "timezone": "America/New_York",
     "locale": "en",
     "disabled_features": [
@@ -238,7 +231,16 @@ Default:
       "save_chart_properties_to_local_storage"
     ]
   }
+}
 ```
+
+## custom_css_url
+
+_string_. Path to a css file that can be injected into the TradingView wrapper.
+
+## disabled_features
+
+_array_. List of default features that will be turned off when the chart loads.
 
 ## library_path
 _string_. Path to your copy of the TradingView charting library, relative to the web root.
