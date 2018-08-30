@@ -198,7 +198,7 @@ _array of objects_. Collect additional information on the signup form which will
 }
 ```
 ## chart
-_string_. Choose which charting library to use.
+_string_. Choose which charting library to use from the following options:
 
 - `APEX`: a high-performance but streamlined chart library that uses no external dependencies
 - `TradingView`: the industry standard in price charting, with a huge number of features and options
@@ -211,10 +211,10 @@ _integer_. Number of lines to show before pagination.
 
 # TradingView
 
-These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the (TradingView Charting Library Wiki)[https://github.com/tradingview/charting_library/wiki] (requires (special access)[https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/]).
+These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the [TradingView Charting Library Wiki](https://github.com/tradingview/charting_library/wiki) (requires [special access](https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/)).
 ```javascript
 {
-  "TVChart": {
+  "TradingView": {
     "timezone": "America/New_York",
     "locale": "en",
     "disabled_features": [
@@ -235,47 +235,16 @@ These are settings passed along to TradingView. The properties listed here are c
 ```
 
 ## custom_css_url
-
 _string_. Path to a css file that can be injected into the TradingView wrapper.
 
 ## disabled_features
-
 _array_. List of default features that will be turned off when the chart loads.
 
 ## library_path
 _string_. Path to your copy of the TradingView charting library, relative to the web root.
 
-Default:
-```javascript
-{
-  TVChart: {
-    library_path: '/vendor/tradingView/'
-  }
-}
-```
-
 ## locale
-
 _string_. Language code used for localizations.
 
-Default:
-```javascript
-{
-  TVChart: {
-    locale: "en"
-  }
-}
-```
-
 ## timezone
-
 _string_. Timezone used when displaying date/time information on the various axes. 
-
-Default:
-```javascript
-{
-  TVChart: {
-    timezone: "America/New_York"
-  }
-}
-```
