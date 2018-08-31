@@ -1,1 +1,1 @@
-Welcome to the apex-web-tools wiki!
+Welcome to the APEX Web wiki.
