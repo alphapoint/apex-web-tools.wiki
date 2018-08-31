@@ -84,13 +84,13 @@ _boolean_. Maximum results shown in balances activity.
 ## generateNewKey
 _boolean_. If set to `true`, a new deposit address will be provided to the user each time they open the deposit interface (recommended). Otherwise, only one deposit address will be provided to the user.
 
-## BankName
+## bankName
 _string_. Displayed during fiat deposits. 
 
-## BankWireNumber
+## bankWireNumber
 _string_. Displayed during fiat deposits. 
 
-## BanAccountNumber
+## bankAccountNumber
 _string_. Displayed during fiat deposits. 
 
 # KYC
