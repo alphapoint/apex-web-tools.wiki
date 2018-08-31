@@ -12,7 +12,7 @@ This setup step will allow you to take advantage of scripts that help with trans
 
 Now let's focus on `index.html` which is where you're going to put the HTML from your landing page. 
 
-# Head
+## Head
 The `<head>` tag of your page should look something like this:
 
 ```html
@@ -33,7 +33,7 @@ You are free to modify this code however you see fit, provided you maintain the 
 
 If you'd like to style the look of the APEX Web trade UI, you can do so by including an additional CSS file in the head. 
 
-# Body
+## Body
 The `<body>` tag of your page should look something like this:
 
 ```html
