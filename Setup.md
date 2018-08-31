@@ -1,8 +1,16 @@
 So you have a cool landing page and you'd like to get your exchange linked up to it. What do you have to do to your landing to get it wired up to the exchange app? Let's dive right in...
 
-First, make sure you have access to your new GitHub repository, provided by AlphaPoint. It should have the prefix `v3` so it'll be something like `https://github.com/alphapoint/v3yourexchange`.
+First, make sure you have access to your new GitHub repository, provided by AlphaPoint. It should have the prefix `v3` so it'll be something like `https://github.com/alphapoint/v3yourexchange`. Next do the following:
 
-Next, clone your repository locally. We're going to focus on `index.html` which is where you're going to put the HTML from your landing page. 
+1. run `git clone <your repository URL>
+1. make sure you have `node` and `npm` installed
+1. run `npm install`
+
+This setup step will allow you to take advantage of scripts that help with translations and upgrading to the latest version of APEX Web.
+
+# Setting up your landing page
+
+Now let's focus on `index.html` which is where you're going to put the HTML from your landing page. 
 
 # Head
 The `<head>` tag of your page should look something like this:
