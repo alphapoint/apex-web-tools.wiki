@@ -3,12 +3,14 @@ Welcome to the APEX Web wiki. The purpose of this documentation is to introduce 
 The basic anatomy of your repository is as follows:
 
 ```
-└ local       » files needed for the trade interface you may customize (like config)
-└ static      » the APEX Web platform files (do not modify)
-└ vendor      » external dependencies that may be required for your site (do not modify)
-└ Web.config  » IIS web server configuration (do not modify)
-└ favicon.ico	
-└ index.html	
-└ mitek.html	
-└ package.json	
+└ 📁**local**        » location for local files and config
+└ 📁static       » the APEX Web platform files
+└ 📁vendor       » external dependencies
+└ 📄Web.config   » IIS web server configuration
+└ 📄favicon.ico  » Favorites icon
+└ 📄**index.html**  » Landing page
+└ 📄mitek.html   » May be required KYC integration
+└ 📄package.json » Used to set up the app
 ```
+
+Visit the setup page to learn how to get started.
