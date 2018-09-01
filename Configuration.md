@@ -1,4 +1,4 @@
-Configuration can be adjusted for your site by updating `local/config.js`. This file will override any default configuration values in the main APEX Web configuration.
+Configuration can be adjusted for your site by updating `local/config.js`. This file allow you to adjust behavior of the APEX Web app to meet your needs.
 
 Each main heading is a property in the configuration file, while each sub heading represents a property that would contain a setting. See examples below.
 
@@ -92,6 +92,38 @@ _string_. Displayed during fiat deposits.
 
 ## bankAccountNumber
 _string_. Displayed during fiat deposits. 
+
+# Footer
+
+```javascript
+Footer: {
+    links: [
+      [
+        {
+          text: "Terms & Conditions",
+          link: ""
+        },
+        {
+          text: "Privacy Policy",
+          link: ""
+        }
+      ],
+      [
+        {
+          text: "info@alphapoint.com",
+          link: "mailto:info@alphapoint.com"
+        },
+        {
+          text: "www.alphapoint.com",
+          link: "https://www.alphapoint.com"
+        }
+      ]
+    ]
+  }
+```
+
+## links
+_arrays of arrays of objects of strings_. A list of links to show in the footer. These links can be translated.
 
 # KYC
 The know your customer (KYC) workflows within the APEX platform are varied depending on the platform, and should not be adjusted without consulting with an expert at AlphaPoint.
