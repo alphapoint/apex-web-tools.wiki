@@ -1,14 +1,14 @@
-So you have a cool landing page and you'd like to get your exchange linked up to it. What do you have to do to your landing to get it wired up to the exchange app? Let's dive right in...
+So you have a cool landing page. Great! What do you have to do to your landing to get it wired up to the exchange app? Let's dive right in...
 
-First, make sure you have access to your new GitHub repository, provided by AlphaPoint. It should have the prefix `v3` so it'll be something like `https://github.com/alphapoint/v3yourexchange`. Next do the following:
+First, make sure you have access to your new GitHub repository, provided by AlphaPoint. It should have the prefix `v3` so it'll be something like `https://github.com/alphapoint/v3yourexchange`. Next, do the following:
 
 1. run `git clone <your repository URL>
 1. make sure you have `node` and `npm` installed
 1. run `npm install`
 
-This setup step will allow you to take advantage of scripts that help with translations and upgrading to the latest version of APEX Web.
+This setup step will allow you to take advantage of scripts that help with translations and upgrading to the latest version of APEX Web. It will also allow you to...
 
-# Running APEX Web locally
+# Run APEX Web locally
 
 In your repository directory, run `npm run serve`. This will run a simple web server which will show you what your exchange looks like.
 
