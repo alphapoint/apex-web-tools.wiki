@@ -13,7 +13,7 @@ Now you can use `template.pot` as a template for translation software like [POEd
 
 # Importing your translations
 
-After you've generated some .PO files you can import the translations.
+After you've generated some `.po` files you can import the translations.
 
 1. copy your `.po` files to `/local/translation/`
 1. run `npm run import-po`
