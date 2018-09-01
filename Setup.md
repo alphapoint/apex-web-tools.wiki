@@ -8,6 +8,10 @@ First, make sure you have access to your new GitHub repository, provided by Alph
 
 This setup step will allow you to take advantage of scripts that help with translations and upgrading to the latest version of APEX Web.
 
+# Running APEX Web locally
+
+In your repository directory, run `npm run serve`. This will run a simple web server which will show you what your exchange looks like.
+
 # Setting up your landing page
 
 Now let's focus on `index.html` which is where you're going to put the HTML from your landing page. 
