@@ -96,7 +96,8 @@ _string_. Displayed during fiat deposits.
 # Footer
 
 ```javascript
-Footer: {
+{
+  Footer: {
     links: [
       [
         {
@@ -120,6 +121,7 @@ Footer: {
       ]
     ]
   }
+}
 ```
 
 ## links
