@@ -75,9 +75,9 @@ _boolean_. Maximum results shown in balances activity.
 {
   "Deposit": {
     "generateNewKey": true,
-    "BankName": "My Bank",
-    "BankWireNumber": "1234567890",
-    "BankAccountNumber": "123456"
+    "bankName": "My Bank",
+    "bankWireNumber": "1234567890",
+    "bankAccountNumber": "123456"
   }
 }
 ```
