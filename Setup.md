@@ -46,10 +46,10 @@ The `<body>` tag of your page should look something like this:
     <script src="/local/config.js"></script>
     <script src="/local/translation/translations.js"></script>
     <script src="/vendor/polyfills.js"></script>
-    <div class="landing-content-container">
+    <div class="landing-content-container" id="landing">
       ...
     </div>
     <script type="text/javascript" src="/static/js/main.js"></script>
   </body>
 ```
-It's essential that you maintain the link to `/local/config.js`, `/local/translation/translations.js`, `/vendor/polyfills.js`, and `/static/js/main.js`. You should put your landing page HTML, as well as any links or script tags, within the `<div class="landing-content-container">`. These will be hidden once the app starts up.
+It's essential that you maintain the link to `/local/config.js`, `/local/translation/translations.js`, `/vendor/polyfills.js`, and `/static/js/main.js`. You should put your landing page HTML, as well as any links or script tags, within a div with the ID of `landing`. These will be hidden once the app starts up.
