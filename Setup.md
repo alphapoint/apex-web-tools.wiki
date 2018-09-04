@@ -2,7 +2,7 @@ So you have a cool landing page. Great! What do you have to do to your landing t
 
 First, make sure you have access to your new GitHub repository, provided by AlphaPoint. It should have the prefix `v3` so it'll be something like `https://github.com/alphapoint/v3yourexchange`. Next, do the following:
 
-1. run `git clone <your repository URL>
+1. run `git clone <your repository URL>`
 1. make sure you have `node` and `npm` installed
 1. run `npm install`
 
