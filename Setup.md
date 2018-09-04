@@ -52,4 +52,6 @@ The `<body>` tag of your page should look something like this:
     <script type="text/javascript" src="/static/js/main.js"></script>
   </body>
 ```
+The `hide` class on body will keep the page from flashing on initial page load. 
+
 It's essential that you maintain the link to `/local/config.js`, `/local/translation/translations.js`, `/vendor/polyfills.js`, and `/static/js/main.js`. You should put your landing page HTML, as well as any links or script tags, within a div with the ID of `landing`. These will be hidden once the app starts up.
