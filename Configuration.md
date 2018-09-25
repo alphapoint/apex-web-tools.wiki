@@ -196,6 +196,40 @@ _boolean_. Determines whether in-exchange transfers ("Send to a Friend") should 
 ## dealPrices
 _object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
 
+# Settings
+
+```javascript
+{
+  Settings: {
+    affiliate: true,
+    apiKeys: true,
+    loyaltyToken: true
+    tradeReports: true,
+    userContacts: true
+  },
+}
+```
+
+## affiliate
+
+_boolean_. Toggles display of the Affiliate Program section of the settings menu.
+
+## apiKeys
+
+_boolean_. Toggles display of the API Keys section of the settings menu.
+
+## loyaltyToken
+
+_boolean_. Toggles display of the Loyalty Token section of the settings menu.
+
+## tradeReports
+
+_boolean_. Toggles display of the Trade Reports section of the settings menu.
+
+## userContacts
+
+_boolean_. Toggles display of the User Contacts section of the settings menu.
+
 # SignupForm
 
 ```javascript
