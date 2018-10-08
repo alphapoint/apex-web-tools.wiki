@@ -29,4 +29,4 @@ A field should look like this:
 - phone (includes international number formats)
 
 # options
-*object* Object where keys represent the internal values and the values represent the values the user sees.
+*object* Object where keys represent the internal values and the values represent the values the user sees. Only needed for the **select** field type.
