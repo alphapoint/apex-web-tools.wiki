@@ -234,9 +234,12 @@ _boolean_. Toggles display of the User Contacts section of the settings menu.
 
 ```javascript
 {
-  SignupForm: {
-    useEmailAsUsername: false
-  }
+  "SignupForm": {
+    "useEmailAsUsername": false,
+    "additionalFields": [],
+    "privacyPolicyLink": "/",
+    "termsAndServicesLink": "/"
+  },
 }
 ```
 
@@ -254,6 +257,14 @@ _array of objects_. Collect additional information on the signup form which will
         "validators": ["required"]
     }]
 ```
+
+## privacyPolicyLink
+
+The link to the privacy policy that is linked from the signup confirmation message.
+
+## termsAndServicesLink
+
+The link to the terms of service that is linked from the signup confirmation message.
 
 # TradingLayout
 ```javascript
