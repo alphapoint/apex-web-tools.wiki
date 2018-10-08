@@ -144,16 +144,7 @@ _array of objects_. The different levels available for the current kyc type each
 
 ### levels.sections
 
-A section holds metadata for creating a form as well as a label for identifying the section visually. 
-A form field looks like this:
-```
-    {
-        "label": "First Name",
-        "name": "firstName",
-        "type": "text",
-        "validators": ["required"]
-    }
-```
+A section holds metadata for creating a form as well as a label for identifying the section visually. See [Field API](https://github.com/alphapoint/apex-web-tools/wiki/Field-API) documentation.
 
 # Pagination
 ```javascript
