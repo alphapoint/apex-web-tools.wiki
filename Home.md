@@ -1,5 +1,9 @@
 Welcome to the APEX Web wiki. The purpose of this documentation is to introduce you to your instance of APEX Web and walk you through the basics of how it's intended to be used. 
 
+Visit the setup page to learn how to get started.
+
+# Making changes
+
 The basic anatomy of your repository is as follows. The files that are safe to edit are highlighted in **bold**.
 
 | file | description |
@@ -13,4 +17,4 @@ The basic anatomy of your repository is as follows. The files that are safe to e
 📄mitek.html | may be required KYC integration
 📄package.json | used to set up the app
 
-Visit the setup page to learn how to get started.
+When you make changes to your repository, please make sure you merge all changes into your **master** branch. All changes will be deployed from **master**.
