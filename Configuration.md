@@ -131,6 +131,17 @@ _string_. Displayed during fiat deposits.
 ## links
 _arrays of arrays of objects of strings_. A list of links to show in the footer. These links can be translated.
 
+# InstrumentSelector
+
+```javascript
+  "InstrumentSelector": {
+    "instruments": []
+  },
+```
+
+## instruments
+_array of strings_. A list of instruments that should be included on the instrument selector (and therefore the dashboard/exchange/trade screens).
+
 # KYC
 The know your customer (KYC) workflows within the APEX platform are varied depending on the platform, and should not be adjusted without consulting with an expert at AlphaPoint.
 
