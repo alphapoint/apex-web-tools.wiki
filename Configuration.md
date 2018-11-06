@@ -74,6 +74,7 @@ _boolean_. Maximum results shown in balances activity.
 ```javascript
 {
   "Deposit": {
+    "MinimumVerificationLevel": 0,
     "generateNewKey": true,
     "bankName": "My Bank",
     "bankWireNumber": "1234567890",
@@ -81,6 +82,9 @@ _boolean_. Maximum results shown in balances activity.
   }
 }
 ```
+## MinimumVerificationLevel
+_integer_. The minimum verification level a user account must have in order to deposit.
+
 ## generateNewKey
 _boolean_. If set to `true`, a new deposit address will be provided to the user each time they open the deposit interface (recommended). Otherwise, only one deposit address will be provided to the user.
 
@@ -129,6 +133,9 @@ _arrays of arrays of objects of strings_. A list of links to show in the footer.
 
 # KYC
 The know your customer (KYC) workflows within the APEX platform are varied depending on the platform, and should not be adjusted without consulting with an expert at AlphaPoint.
+
+## MinimumVerificationLevel
+_integer_. The minimum verification level a user account must have in order to trade on the exchange.
 
 ## type
 _string_. KYC type. Valid options are `IM` (Identity Mind) and `Manual`.
@@ -318,3 +325,15 @@ _string_. Language code used for localizations.
 
 ## timezone
 _string_. Timezone used when displaying date/time information on the various axes. 
+
+
+# Withdraw
+
+```javascript
+  "Withdraw": {
+    "MinimumVerificationLevel": 0
+  },
+```
+
+## MinimumVerificationLevel
+_integer_. The minimum verification level a user account must have in order to withdraw.
