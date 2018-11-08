@@ -89,12 +89,19 @@ _boolean_. If set to `true`, a new deposit address will be provided to the user 
 ## showDepositIdModal
 _boolean_. If set to `true`, a modal will appear after a deposit is completed showing the deposit ticket ID with a short confirmation message.
 
-## Currency-specific configuration
+## [Currency-Specific Deposit Configuration]
 
 ```javascript
 {
 	Deposit: {
 		USD: {
+			"instructions": {
+				"text": ["To deposit USD to your account, please see the instructions here:'],
+				"link": {
+					"url": "https://chase.com/",
+					"text": "How to deposit USD to my account via bank transfer"
+				}
+			}
 			"bankName": "My USD Bank",
 			"bankWireNumber": "1234567890",
 			"bankAccountNumber": "123456"
@@ -102,6 +109,12 @@ _boolean_. If set to `true`, a modal will appear after a deposit is completed sh
 	}
 }
 ```
+
+### instructions
+_object_. Will override the deposit instructions that appear to the left of the deposit form and also allow for the inclusion of a link. The object must have the following properties:
+
+- `text` an array of strings which render as a series of paragraphs
+- `link` an object with the property of `url` and `text` which will be used to render the link
 
 ### bankName
 _string_. Displayed during fiat deposits. 
