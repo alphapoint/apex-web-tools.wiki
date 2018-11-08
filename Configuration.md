@@ -76,9 +76,7 @@ _boolean_. Maximum results shown in balances activity.
   "Deposit": {
     "MinimumVerificationLevel": 0,
     "generateNewKey": true,
-    "bankName": "My Bank",
-    "bankWireNumber": "1234567890",
-    "bankAccountNumber": "123456"
+    "showDepositIdModal": false
   }
 }
 ```
@@ -88,14 +86,32 @@ _integer_. The minimum verification level a user account must have in order to d
 ## generateNewKey
 _boolean_. If set to `true`, a new deposit address will be provided to the user each time they open the deposit interface (recommended). Otherwise, only one deposit address will be provided to the user.
 
-## bankName
+## showDepositIdModal
+_boolean_. If set to `true`, a modal will appear after a deposit is completed showing the deposit ticket ID with a short confirmation message.
+
+## Currency-specific configuration
+
+```javascript
+{
+	Deposit: {
+		USD: {
+			"bankName": "My USD Bank",
+			"bankWireNumber": "1234567890",
+			"bankAccountNumber": "123456"
+		}
+	}
+}
+```
+
+### bankName
 _string_. Displayed during fiat deposits. 
 
-## bankWireNumber
+### bankWireNumber
 _string_. Displayed during fiat deposits. 
 
-## bankAccountNumber
-_string_. Displayed during fiat deposits. 
+### bankAccountNumber
+_string_. Displayed during fiat deposits.
+
 
 # Footer
 
