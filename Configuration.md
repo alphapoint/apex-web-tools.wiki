@@ -241,10 +241,10 @@ _object of arrays of integers_. For templates that include a buy/sell layout (cu
   Settings: {
     affiliate: true,
     apiKeys: true,
+    kyc: true,
     loyaltyToken: true,
     tradeReports: true,
-    userContacts: true,
-    kyc: true
+    userContacts: true
   },
 }
 ```
@@ -257,13 +257,13 @@ _boolean_. Toggles display of the Affiliate Program section of the settings menu
 
 _boolean_. Toggles display of the API Keys section of the settings menu.
 
-## loyaltyToken
-
-_boolean_. Toggles display of the Loyalty Token section of the settings menu.
-
 ## kyc
 
 _boolean_. Toggles display of the Verification Level section of the settings menu.
+
+## loyaltyToken
+
+_boolean_. Toggles display of the Loyalty Token section of the settings menu.
 
 ## tradeReports
 
