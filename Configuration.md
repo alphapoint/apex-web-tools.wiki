@@ -101,10 +101,11 @@ _boolean_. If set to `true`, a modal will appear after a deposit is completed sh
           "url": "https://chase.com/",
           "text": "How to deposit USD to my account via bank transfer"
         }
+      },
+      "bankName": "My USD Bank",
+      "bankWireNumber": "1234567890",
+      "bankAccountNumber": "123456"
     }
-    "bankName": "My USD Bank",
-    "bankWireNumber": "1234567890",
-    "bankAccountNumber": "123456"
   }
 }
 ```
