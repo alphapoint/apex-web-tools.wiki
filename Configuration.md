@@ -93,20 +93,19 @@ _boolean_. If set to `true`, a modal will appear after a deposit is completed sh
 
 ```javascript
 {
-	Deposit: {
-		USD: {
-			"instructions": {
-				"text": ["To deposit USD to your account, please see the instructions here:'],
-				"link": {
-					"url": "https://chase.com/",
-					"text": "How to deposit USD to my account via bank transfer"
-				}
-			}
-			"bankName": "My USD Bank",
-			"bankWireNumber": "1234567890",
-			"bankAccountNumber": "123456"
-		}
-	}
+  Deposit: {
+    USD: {
+      "instructions": {
+        "text": ["To deposit USD to your account, please see the instructions here:"],
+        "link": {
+          "url": "https://chase.com/",
+          "text": "How to deposit USD to my account via bank transfer"
+        }
+    }
+    "bankName": "My USD Bank",
+    "bankWireNumber": "1234567890",
+    "bankAccountNumber": "123456"
+  }
 }
 ```
 
