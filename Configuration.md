@@ -38,6 +38,7 @@ _string_. Changes the base color scheme of the interface. Choices are `dark` and
 
 ## locale
 _string_. Valid values are BCP 47 language tags e.g. `"en-US"`, `"pt-BR"`
+This setting allows for decimal places to be split according to `.` or `,` 
 
 ## dateFormat
 _string_. Formats supported are any ordering of `M`/`MM`, `D`/`DD` and `YYYY` with `-`, `/`, or `.` separators.
