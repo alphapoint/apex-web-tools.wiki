@@ -1,3 +1,5 @@
+Most operators choose to let AlphaPoint host their front ends, but you may choose to control your own web server or run a parallel staging server to aid in your own development and customiztion efforts. In any case, this page provides guidance on how to host APEX Web on your own web server.
+
 APEX Web is a typical single page app (SPA). SPA's uses `window.history` to modify the browser history to give the appearance of browsing to different routes, when in fact the user never leaves the app. The app knows how to respond to a route like /login, but the web server, on its own, does not. Without additional configuration your web server will respond with a 404 (not found) when requesting a route like /login or even when refreshing the page. 
 
 To correct for this default behavior, it's necessary to add a little bit of extra configuration to route all 404s to `/index.html`, where APEX Web can take over. The way you accomplish this varies depending on your server configuration. 
