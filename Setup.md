@@ -62,6 +62,6 @@ In general, you should be cautious about using third party scripts on your landi
 
 For other scripts, in particular floating chat windows like Zen Desk, etc., we recommend including references to those scripts either at the bottom of the `<body>` tag or the bottom of the `<head>` tag, in order to keep those scripts running on both your landing page and on the trade UI.
 
-## Other Pages
+# Other Pages
 
 It's common practice to have other pages on your site, including a privacy policy, terms and conditions, or other information about your exchange/company. These pages should **not** include references to `main.js` as this may cause unwanted behavior on these other pages of your site.
