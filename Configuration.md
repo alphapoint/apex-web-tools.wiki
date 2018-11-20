@@ -55,6 +55,12 @@ _array of strings_. Contains an array of products that are going to be used in t
 ## instruments
 _array of strings_. Same as products but for instruments, e.g. `["BTCUSD", "ETHUSD", "LTCBTC"]`. Again, if this option is set, any instruments not included on this list will be ignored. Otherwise, all instruments will be shown in the order they were entered.
 
+## authTimeout
+_integer_. When an attempt to revalidate a user’s authentication token takes longer than `authTimeout` ms, the token is deleted and the browser reloads, effectively logging out the user. This functionality is turned off by default. 
+
+## phoneWhiteListCountries
+_array of strings_. A list of country codes to include on all phone inputs. [This is a list of the available country codes](https://github.com/catamphetamine/react-phone-number-input/blob/master/locale/default.json), but you should only include the keys, and not the labels, so that the option should look like `['US', 'GB']`.
+
 # BalancesLayout
 ```javascript
 {
