@@ -14,7 +14,7 @@ The basic anatomy of your repository is as follows. The files that are safe to e
 | --- | --- |
 📁**local** | **location for local files and config**
 📁static | the APEX Web platform files
-📁**vendor** | **external dependencies, modifications are ok, but file names and locations should not be changed**
+📁**vendor** | **external dependencies, do not rename/move files**
 📄Web.config | IIS web server configuration
 📄favicon.ico | favorites icon
 📄**index.html** | **landing page**
