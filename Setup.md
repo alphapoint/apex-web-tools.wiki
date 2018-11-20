@@ -55,3 +55,13 @@ The `<body>` tag of your page should look something like this:
 The `hide` class on body will keep the page from flashing on initial page load. 
 
 It's essential that you maintain the link to `/local/config.js`, `/local/translation/translations.js`, `/vendor/polyfills.js`, and `/static/js/main.js`. You should put your landing page HTML, as well as any links or script tags, within a `<div>` with the ID of `landing`. These will be hidden once APEX Web starts up.
+
+## Third Party Scripts
+
+In general, you should be cautious about using third party scripts on your landing page that use event handlers, as the entirety of your landing page will be hidden when APEX Web starts up.
+
+For other scripts, in particular floating chat windows like Zen Desk, etc., we recommend including references to those scripts either at the bottom of the `<body>` tag or the bottom of the `<head>` tag, in order to keep those scripts running on both your landing page and on the trade UI.
+
+## Other Pages
+
+It's common practice to have other pages on your site, including a privacy policy, terms and conditions, or other information about your exchange/company. These pages should **not** include references to `main.js` as this may cause unwanted behavior on these other pages of your site.
