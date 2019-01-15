@@ -183,7 +183,7 @@ _array of strings_. A list of instruments that should be included on the instrum
 # KYC
 The know your customer (KYC) workflows within the APEX platform are varied depending on the platform, and should not be adjusted without consulting with an expert at AlphaPoint.
 
-## UpfrontKYC:
+## UpfrontKYC
 _boolean_. Used to gate the entire app until KYC reaches MinimumVerificationLevel's level.
 
 ## MinimumVerificationLevel
