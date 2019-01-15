@@ -391,3 +391,16 @@ _string_. Timezone used when displaying date/time information on the various axe
 
 ## MinimumVerificationLevel
 _integer_. The minimum verification level a user account must have in order to withdraw.
+
+
+# LandingPage
+```javascript
+{
+  "LandingPage": {
+    "forceLogIn": false
+  },
+}
+```
+
+## forceLogIn
+_boolean_. Used to control whether or not to show login in place of landing-page.
