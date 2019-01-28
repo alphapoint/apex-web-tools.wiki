@@ -16,7 +16,8 @@ Each main heading is a property in the configuration file, while each sub headin
     "timeFormat": "HH:mm:ss",
     "dateTimeFormat": "M-D-YYYY h:mma",
     "authTimeout": 0,
-    "phoneWhiteListCountries": ["US", "GB", "FR", "CA"]
+    "phoneWhiteListCountries": ["US", "GB", "FR", "CA"],
+    "siteLogo": "site-logo.svg"
   }
 }
 ```
@@ -62,6 +63,9 @@ _integer_. When an attempt to revalidate a user’s authentication token takes l
 
 ## phoneWhiteListCountries
 _array of strings_. A list of country codes to include on all phone inputs. [This is a list of the available country codes](https://github.com/catamphetamine/react-phone-number-input/blob/master/locale/default.json), but you should only include the keys, and not the labels, so that the option should look like `["US", "GB", "FR", "CA"]`.
+
+## siteLogo
+_string_. Used to override the default site logo utilized in the app. Logos should be located in ./local/logos. The site logo utilized on the landing-page is changeable via adjusting your index.html.
 
 # BalancesLayout
 ```javascript
