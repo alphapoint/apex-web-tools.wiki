@@ -2,6 +2,8 @@ Configuration can be adjusted for your site by updating `local/config.js`. This 
 
 Each main heading is a property in the configuration file, while each sub heading represents a property that would contain a setting. See examples below.
 
+***
+
 # global
 
 ```javascript
@@ -67,6 +69,8 @@ _array of strings_. A list of country codes to include on all phone inputs. [Thi
 ## siteLogo
 _string_. Used to override the default site logo utilized in the app. Logos should be located in ./local/logos. The site logo utilized on the landing-page is changeable via adjusting your index.html.
 
+***
+
 # BalancesLayout
 ```javascript
 {
@@ -82,6 +86,8 @@ _boolean_. Used to control whether or not to show pagination controls.
 
 ## maxLines
 _boolean_. Maximum results shown in balances activity.
+
+***
 
 # Deposit
 ```javascript
@@ -138,6 +144,7 @@ _string_. Displayed during fiat deposits.
 ### bankAccountNumber
 _string_. Displayed during fiat deposits.
 
+***
 
 # Footer
 
@@ -173,6 +180,8 @@ _string_. Displayed during fiat deposits.
 ## links
 _arrays of arrays of objects of strings_. A list of links to show in the footer. These links can be translated.
 
+***
+
 # InstrumentSelector
 
 ```javascript
@@ -183,6 +192,8 @@ _arrays of arrays of objects of strings_. A list of links to show in the footer.
 
 ## instruments
 _array of strings_. A list of instruments that should be included on the instrument selector (and therefore the dashboard/exchange/trade screens).
+
+***
 
 # KYC
 The know your customer (KYC) workflows within the APEX platform are varied depending on the platform, and should not be adjusted without consulting with an expert at AlphaPoint.
@@ -209,6 +220,8 @@ _array of objects_. The different levels available for the current kyc type each
 
 A section holds metadata for creating a form as well as a label for identifying the section visually. See [Field API](https://github.com/alphapoint/apex-web-tools/wiki/Field-API) documentation.
 
+***
+
 # Pagination
 ```javascript
 {
@@ -219,6 +232,8 @@ A section holds metadata for creating a form as well as a label for identifying 
 ```
 ## maxPages
 _integer_. Number of page numbers listed at the center of the common pagination component.
+
+***
 
 # RecentActivity
 ```javascript
@@ -231,6 +246,7 @@ _integer_. Number of page numbers listed at the center of the common pagination 
 ## showTransfers
 _boolean_. Determines whether in-exchange transfers ("Send to a Friend") should be shown in the Recent Activity feed.
 
+***
 
 # RetailBuySell
 ```javascript
@@ -249,6 +265,10 @@ _boolean_. Determines whether in-exchange transfers ("Send to a Friend") should 
 
 ## dealPrices
 _object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
+
+_Deal quantities are generated via movement on the exchange’s order book. Lack of quantities can happen when there isn't enough liquidity in the market to fulfill the order._
+
+***
 
 # Settings
 
@@ -289,6 +309,8 @@ _boolean_. Toggles display of the Trade Reports section of the settings menu.
 
 _boolean_. Toggles display of the User Contacts section of the settings menu.
 
+***
+
 # SignupForm
 
 ```javascript
@@ -325,6 +347,8 @@ The link to the privacy policy that is linked from the signup confirmation messa
 
 The link to the terms of service that is linked from the signup confirmation message.
 
+***
+
 # TradingLayout
 ```javascript
 {
@@ -347,36 +371,45 @@ _boolean_. Determines whether pagination is used on the trading page.
 ## maxLines
 _integer_. Number of lines to show before pagination.
 
+***
+
 # TradingView
 
-These are settings passed along to TradingView. The properties listed here are common customizations, but there are many more documented in the [TradingView Charting Library Wiki](https://github.com/tradingview/charting_library/wiki) (requires [special access](https://www.tradingview.com/HTML5-stock-forex-bitcoin-charting-library/)).
+These are settings passed along to TradingView, an advanced financial visualization platform integrated with the Apex-Web codebase. None of the properties listed here are required unless intended to be utilized.
 ```javascript
-{
-  "TradingView": {
-    "timezone": "America/New_York",
-    "locale": "en",
-    "disabled_features": [
-      "header_widget",
-      "timeframes_toolbar",
-      "control_bar",
-      "edit_buttons_in_legend",
-      "context_menus",
-      "left_toolbar",
-      "header_symbol_search",
-      "header_compare",
-      "header_fullscreen_button",
-      "use_localstorage_for_settings",
-      "save_chart_properties_to_local_storage"
-    ]
-  }
+TradingView: {
+    custom_css_url: "public/vendor/tradingview/charting_library-dark-theme.css",
+    disabled_features: [],
+    enabled_features: [],
+    library_path: "",
+    locale: "en",
+    timezone: "America/New_York",
+    time_frames: []
 }
 ```
 
 ## custom_css_url
-_string_. Path to a css file that can be injected into the TradingView wrapper.
+_string_. Path to a css file that can be injected into the TradingView wrapper, relative to the web root.
 
 ## disabled_features
-_array_. List of [featuresets](http://tradingview.github.io/featuresets.html) that will be turned off when the chart loads.
+_array_. List of featuresets that will be disabled on when the chart loads if included in this array. By default these features are enabled.
+
+Features Capable of disabling:
+
+* header_widget: Toggles the visibility of the actionable items located at the top of the chart.
+* timeframes_toolbar: Toggles time-frame list visibility located in the timeframes picker at the chart bottom-left.
+
+## enabled_features
+_array_. List of featuresets that will be turned on when the chart loads if included in this array.
+
+By default these features are disabled.
+
+Features Capable of enabling:
+
+* header_screenshot: Allows a screenshot of the current chart to be taken. head_widget must also be enabled in order to see this functionality.
+* header_undo_redo: Toggles the ability to show the undo and redo buttons, which allow you to step forwards and backwards through actions enacted on the chart. The head_widget must also be enabled in order to see this functionality.
+* header_chart_type: Toggles the ability to switch the type of chart, located in the head_widget. Types Available: Bars, Candles, Hollow Candles, Heikin Ashi, Line, Area, and Baseline. The head_widget must also be enabled in order to see this functionality.
+* left_toolbar: Toggles the ability to view the left toolbar, which contains chart drawing and annotation tools.
 
 ## library_path
 _string_. Path to your copy of the TradingView charting library, relative to the web root.
@@ -384,9 +417,95 @@ _string_. Path to your copy of the TradingView charting library, relative to the
 ## locale
 _string_. Language code used for localizations.
 
+Supported locale settings:
+
+* Chinese = zh
+* English = en
+* French = fr
+* German = de
+* Hebrew = he_IL
+* Italian = it
+* Japanese = ja
+* Korean = ko
+* Polish = pl
+* Portuguese = pt
+* Russian = ru
+* Spanish = es
+* Thai = th
+* Turkish = tr
+* Vietnamese = vi
+
 ## timezone
 _string_. Timezone used when displaying date/time information on the various axes. 
 
+Supported time zones:
+
+* "America/New_York"
+* "America/Los_Angeles"
+* "America/Chicago"
+* "America/Phoenix"
+* "America/Toronto"
+* "America/Vancouver"
+* "America/Argentina/Buenos_Aires"
+* "America/El_Salvador"
+* "America/Sao_Paulo"
+* "America/Bogota"
+* "Europe/Moscow"
+* "Europe/Athens"
+* "Europe/Berlin"
+* "Europe/London"
+* "Europe/Madrid"
+* "Europe/Paris"
+* "Europe/Warsaw"
+* "Australia/Sydney"
+* "Australia/Brisbane"
+* "Australia/Adelaide"
+* "Australia/ACT"
+* "Asia/Almaty"
+* "Asia/Ashkhabad"
+* "Asia/Tokyo"
+* "Asia/Taipei"
+* "Asia/Singapore"
+* "Asia/Shanghai"
+* "Asia/Seoul"
+* "Asia/Tehran"
+* "Asia/Dubai"
+* "Asia/Kolkata"
+* "Asia/Hong_Kong"
+* "Asia/Bangkok"
+* "Pacific/Auckland"
+* "Pacific/Chatham"
+* "Pacific/Fakaofo"
+* "Pacific/Honolulu"
+
+## time_frames
+_array_. Timezone used when displaying date/time information on the various axes. 
+
+List of time frames visible in timeframes picker at the chart bottom-left. Each of those buttons on its left side switches time frame of the chart. Switching time frame means:
+
+1. switch the chart resolution
+2. force the chart bars to scale horizontally to have the whole requested range visible
+
+```javascript
+time_frames: [
+    {text:"1m",resolution:"1"},
+    {text:"5m",resolution:"5"},
+    {text:"15m",resolution:"15"},
+    {text:"30m",resolution:"30"},
+    {text:"1h",resolution:"60"},
+    {text:"6h",resolution:"360"},
+    {text:"12h",resolution:"720"},
+    {text:"1d",resolution:"D"},
+    {text:"5d",resolution:"5D"},
+    {text:"1y",resolution:"30D"}
+]
+```
+
+A time frame is an object containing both a text and resolution properties.
+
+_I.e., clicking 1Y will make the chart to switch resolution to 1D and to scale to show all bars for 1 year back. Each time frame has its own chart resolution._
+
+***
 
 # Withdraw
 
@@ -399,6 +518,7 @@ _string_. Timezone used when displaying date/time information on the various axe
 ## MinimumVerificationLevel
 _integer_. The minimum verification level a user account must have in order to withdraw.
 
+***
 
 # LandingPage
 ```javascript
