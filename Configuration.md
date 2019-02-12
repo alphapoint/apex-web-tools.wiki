@@ -409,7 +409,7 @@ Features Capable of enabling:
 * header_screenshot: Allows a screenshot of the current chart to be taken. head_widget must also be enabled in order to see this functionality.
 * header_undo_redo: Toggles the ability to show the undo and redo buttons, which allow you to step forwards and backwards through actions enacted on the chart. The head_widget must also be enabled in order to see this functionality.
 * header_chart_type: Toggles the ability to switch the type of chart, located in the head_widget. Types Available: Bars, Candles, Hollow Candles, Heikin Ashi, Line, Area, and Baseline. The head_widget must also be enabled in order to see this functionality.
-* left_toolbar: Toggles the ability to view the left toolbar, which contains chart drawing and annotation tools.
+* left_toolbar: Toggles the ability to view the left toolbar, which contains chart drawing and annotation tools. **_Note: The Left Toolbar requires its container element to have a width of 566px+ and a height of 450px+ for visibility on screen._**
 
 ## library_path
 _string_. Path to your copy of the TradingView charting library, relative to the web root.
