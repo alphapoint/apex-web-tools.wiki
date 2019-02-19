@@ -9,7 +9,7 @@ The translation template contains all prompts and phrases shown in the APEX Web 
 1. you should now see a new file `/local/translation/template.pot`
 1. commit the file to your repository so that you can reference it later
 
-# Creating your translations (.po files)
+# Creating and updating your translations (.po files)
 
 Now you can use `template.pot` as a template for translation software like [POEdit](https://poedit.net/). In POEdit, for example, go to `File -> New From POT/PO File...` and select your `template.pot` file to get started. You will be prompted to enter the language of your translation. You can select English if you would just like to modify the prompts.
 
