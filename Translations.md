@@ -21,5 +21,8 @@ After you've generated some `.po` files you can import the translations.
 1. run `npm run import-po`
 1. commit the updated `translations.js` file to your repository
 
+
+***
+
 # Note
 When utilizing site translations you must have a translation file for each language you want to make available to a user. Even if you want one of the languages to be English (the site default), you will need to include an English PO file in order for the user to have the ability to switch between your translated language and English. Otherwise, the user will only be able to select the one language you provided a translation file for.
