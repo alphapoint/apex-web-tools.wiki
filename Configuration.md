@@ -85,11 +85,9 @@ _string_. The link to the api documentation located within user-settings page. U
 
 # BalancesLayout
 ```javascript
-{
-  "BalancesLayout": {
-    "usePagination": true,
-    "maxLines": 100
-  }
+BalancesLayout: {
+  usePagination: true,
+  maxLines: 100
 }
 ```
 
