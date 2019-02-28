@@ -71,6 +71,18 @@ _string_. Used to override the default site logo utilized in the app. Logos shou
 
 ***
 
+# ApiKeys
+```javascript
+ApiKeys: { 
+    documentationLink: "https://alphapoint.github.io/slate/"
+}
+```
+
+## documentationLink
+_string_. The link to the api documentation located within user-settings page. URL is labeled "View: API Documentation".
+
+***
+
 # BalancesLayout
 ```javascript
 {
