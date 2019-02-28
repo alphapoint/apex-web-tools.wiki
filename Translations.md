@@ -1,5 +1,7 @@
 APEX Web is capable of being translated into multiple languages. You can also use English translations to modify any prompts you see in APEX Web.
 
+**It is recommended that clients execute wanted config-textual changes before setting up translations, as updating them post translation template generation can cause the need for a re-run of the entire translation workflow.**
+
 # Creating and updating a translation template (.pot file)
 
 The translation template contains all prompts and phrases shown in the APEX Web app, including those found in your own config.js files. To create a translation template:
