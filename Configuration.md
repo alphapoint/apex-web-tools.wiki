@@ -554,4 +554,4 @@ _boolean_. Used to control whether or not to show login in place of landing-page
 ```
 
 ## defaultInterval
-_integer_. Specifies in seconds how frequently to obtain ticker updates. Default is 60 — one minute. Supported values are: 60, 300, 900, 1800, 3600, 7200, 14400, 21600, 43200, 86400, 604800, 2419200, 9676800, 125798400.
+_integer_. Specifies in seconds how frequently to obtain ticker updates. Default is 60 — one minute. Configuring this value will change the default subscribed interval of the ticker component as well as the TradingView charts. Supported values are: 60, 300, 900, 1800, 3600, 7200, 14400, 21600, 43200, 86400, 604800, 2419200, 9676800, 125798400.
