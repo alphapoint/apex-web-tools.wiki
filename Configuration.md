@@ -541,3 +541,17 @@ _integer_. The minimum verification level a user account must have in order to w
 
 ## forceLogIn
 _boolean_. Used to control whether or not to show login in place of landing-page.
+
+***
+
+# TickerData
+```javascript
+{
+  "TickerData": {
+    "defaultInterval": 86400
+  },
+}
+```
+
+## defaultInterval
+_integer_. Specifies in seconds how frequently to obtain ticker updates. Default is 60 — one minute. Supported values are: 60, 300, 900, 1800, 3600, 7200, 14400, 21600, 43200, 86400, 604800, 2419200, 9676800, 125798400.
