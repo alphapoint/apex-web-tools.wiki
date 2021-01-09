@@ -276,10 +276,14 @@ _boolean_. Determines whether in-exchange transfers ("Send to a Friend") should 
 ```
 
 ## orderType
-_integer_. The order type to submit from the Retail Buy/Sell page. Corresponds to the same constants as "SendOrder" (https://alphapoint.github.io/slate/#sendorder). Note: this configuration is deprecated in apex-web v0.5 and up, the Retail Buy/Sell page submits a "Market by Value" order.
+_integer_. The order type to submit from the Retail Buy/Sell page. Corresponds to the same constants as "SendOrder" (https://alphapoint.github.io/slate/#sendorder). 
+
+_Note: this configuration is deprecated in apex-web v0.5 and up, the Retail Buy/Sell page submits a "Market by Value" order._
 
 ## timeInForce
-_integer_. The TimeInForce setting for orders submitted on the Retail Buy/Sell page. Corresponds to the same constants as "SendOrder" (https://alphapoint.github.io/slate/#sendorder). Note: this configuration is deprecated in apex-web v0.5 and up, the Retail Buy/Sell page submits a "Market by Value" order.
+_integer_. The TimeInForce setting for orders submitted on the Retail Buy/Sell page. Corresponds to the same constants as "SendOrder" (https://alphapoint.github.io/slate/#sendorder). 
+
+_Note: this configuration is deprecated in apex-web v0.5 and up, the Retail Buy/Sell page submits a "Market by Value" order._
 
 ## dealPrices
 _object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
