@@ -262,6 +262,8 @@ _boolean_. Determines whether in-exchange transfers ("Send to a Friend") should 
 ```javascript
 {
   "RetailBuySell": {
+    "orderType": 2,
+    "timeInForce": 4,
     "dealPrices": {
       "BTCUSD": [100, 200, 500, 1000],
       "ETHUSD": [100, 200, 500, 1000],
@@ -272,6 +274,12 @@ _boolean_. Determines whether in-exchange transfers ("Send to a Friend") should 
   }
 }
 ```
+
+## orderType
+_integer_. The order type to submit from the Retail Buy/Sell page. Corresponds to the same constants as "SendOrder" (https://alphapoint.github.io/slate/#sendorder). Note: this configuration is deprecated in apex-web v0.5 and up, the Retail Buy/Sell page submits a "Market by Value" order.
+
+## timeInForce
+_integer_. The TimeInForce setting for orders submitted on the Retail Buy/Sell page. Corresponds to the same constants as "SendOrder" (https://alphapoint.github.io/slate/#sendorder). Note: this configuration is deprecated in apex-web v0.5 and up, the Retail Buy/Sell page submits a "Market by Value" order.
 
 ## dealPrices
 _object of arrays of integers_. For templates that include a buy/sell layout (currently `MILAN` and `CAPETOWN`). An object, where each key is an instrument, and the value is an array of integers representing the prices displayed on the buy/sell interface.
